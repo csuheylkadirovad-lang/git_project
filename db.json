@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "qodirov",
+      "password": "12345",
+      "name": "Suhayl"
+    },
+    {
+      "id": 2,
+      "username": "zaynuttinov",
+      "password": "11111",
+      "name": "azimjon"
+    }
+  ]
+}
